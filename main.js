@@ -21,11 +21,18 @@ document.addEventListener('click', (e) => {
   if (siteNav.classList.contains('open') && !e.target.closest('.nav')) setMenu(false);
 });
 
-// ---------- Experience: show the first two bullets, the rest on demand ----------
+// The first screen (hero + stats + ticker) fills the viewport below the sticky nav.
+const nav = document.querySelector('.nav');
+const setNavH = () => document.documentElement.style.setProperty('--nav-h', `${nav.offsetHeight}px`);
+setNavH();
+new ResizeObserver(setNavH).observe(nav);
+
+// ---------- Experience and project cards: show the first two bullets, the rest on demand ----------
 const VISIBLE = 2;
-document.querySelectorAll('.row-main ul').forEach((list) => {
+document.querySelectorAll('.row-main ul, .cards .card > ul').forEach((list) => {
   const hidden = list.children.length - VISIBLE;
-  if (hidden < 2) return; // not worth a click for a single extra bullet
+  // Cards collapse even for one extra bullet so they all start the same length.
+  if (hidden < (list.closest('.card') ? 1 : 2)) return;
   list.classList.add('collapsed');
   const btn = document.createElement('button');
   btn.type = 'button';
@@ -35,6 +42,7 @@ document.querySelectorAll('.row-main ul').forEach((list) => {
   btn.addEventListener('click', () => {
     const open = list.classList.toggle('collapsed') === false;
     btn.setAttribute('aria-expanded', String(open));
+    list.closest('.card')?.classList.toggle('open', open);
     btn.textContent = open ? 'Show less' : `+ ${hidden} more`;
   });
   list.after(btn);
