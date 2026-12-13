@@ -235,7 +235,6 @@ mark { background: var(--lime); color: var(--ink); padding: 0 4px; font-weight: 
 a.repo:hover { color: var(--hot-text); }
 a.repo:hover span { transform: translate(2px, -2px); }
 .repo span { display: inline-block; transition: transform 0.12s; }
-.repo-off { color: var(--muted); }
 .card-feature .repo { display: flex; }
 .center { display: flex; justify-content: center; margin-top: 44px; }
 
