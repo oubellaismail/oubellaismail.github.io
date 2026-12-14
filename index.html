@@ -8,6 +8,31 @@
   <meta name="theme-color" content="#f2eddf">
   <meta property="og:title" content="Oubella Ismail · DevSecOps & Platform Engineer">
   <meta property="og:description" content="I secure what others deploy. Kubernetes, CI/CD, GitOps, supply-chain security and observability.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oubellaismail.me/">
+  <meta property="og:site_name" content="oubella.ismail">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://oubellaismail.me/">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Oubella Ismail",
+    "url": "https://oubellaismail.me/",
+    "jobTitle": "DevSecOps & Platform Engineer",
+    "description": "Cybersecurity engineering student at ENSA Agadir, building secure-by-default delivery platforms on Kubernetes.",
+    "alumniOf": [
+      { "@type": "CollegeOrUniversity", "name": "National School of Applied Sciences (ENSA) Agadir" },
+      { "@type": "CollegeOrUniversity", "name": "Higher School of Technology (EST) Essaouira" }
+    ],
+    "address": { "@type": "PostalAddress", "addressLocality": "Agadir", "addressCountry": "MA" },
+    "knowsAbout": ["DevSecOps", "Kubernetes", "Terraform", "CI/CD", "GitOps", "Supply-chain security", "Observability", "OpenStack", "Kafka"],
+    "sameAs": [
+      "https://www.linkedin.com/in/oubellaismail",
+      "https://github.com/oubellaismail"
+    ]
+  }
+  </script>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='5' fill='%23ff4d00' stroke='%23171411' stroke-width='2'/%3E%3Ctext x='16' y='22' font-family='Impact,sans-serif' font-size='16' text-anchor='middle' fill='%23fff'%3EOI%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -289,8 +314,16 @@
           <h2>Arsenal</h2>
           <p>The tools I reach for, grouped by where they sit in the pipeline: from the first commit to the running cluster.</p>
         </div>
-        <div class="skills">
-          <div class="box reveal"><h3>Cloud &amp; Containers</h3><div class="chips"><span>Docker</span><span>Kubernetes (DOKS)</span><span>Helm</span><span>DigitalOcean</span><span>Virtualization (VMs, NAT/bridged)</span></div></div>
+        <div class="core reveal">
+          <h3>Core stack</h3>
+          <p>The tools behind every project above.</p>
+          <ul class="core-chips">
+            <li>Kubernetes</li><li>Docker</li><li>Terraform</li><li>Ansible</li><li>GitHub Actions</li><li>ArgoCD</li>
+            <li>Kyverno</li><li>Cosign</li><li>Trivy</li><li>Falco</li><li>Grafana</li><li>Python</li>
+          </ul>
+        </div>
+        <div class="skills" id="skills-all">
+          <div class="box reveal"><h3>Cloud &amp; Containers</h3><div class="chips"><span>Docker</span><span>Kubernetes (DOKS)</span><span>Helm</span><span>DigitalOcean</span><span>OpenStack (DevStack)</span><span>Virtualization (VMs, NAT/bridged)</span></div></div>
           <div class="box reveal"><h3>IaC &amp; CI/CD</h3><div class="chips"><span>Terraform</span><span>Ansible</span><span>GitHub Actions</span><span>ArgoCD (GitOps)</span><span>Jenkins (concepts)</span></div></div>
           <div class="box reveal"><h3>DevSecOps Tooling</h3><div class="chips"><span>Semgrep</span><span>Gitleaks</span><span>OWASP Dependency-Check</span><span>Trivy</span><span>Hadolint</span><span>Falco</span><span>Cilium</span></div></div>
           <div class="box reveal"><h3>Supply Chain &amp; Secrets</h3><div class="chips"><span>STRIDE threat modeling</span><span>SBOM (Syft)</span><span>Cosign/Sigstore</span><span>Kyverno</span><span>External Secrets Operator</span><span>Infisical</span></div></div>
